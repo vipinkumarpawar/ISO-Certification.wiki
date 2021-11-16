@@ -27,9 +27,9 @@ Make an Action Plan: When the ISO auditor has done with the existing gaps in you
 Initial Certification Audit: This is divided into two categories:-
     
 
-### Stage 1: The changes will be audited by the ISO auditor in the organization. Then they will identify the possible non-      conformities in your systems and procedures to the desired quality management system. They can divide these non-conformities into minor and major non-conformities. The applicant must carefully assess all the non-conformities and get it aligned as per the desired quality standards through modification in the techniques and processes used by the organization.
+Stage 1: The changes will be audited by the ISO auditor in the organization. Then they will identify the possible non-      conformities in your systems and procedures to the desired quality management system. They can divide these non-conformities into minor and major non-conformities. The applicant must carefully assess all the non-conformities and get it aligned as per the desired quality standards through modification in the techniques and processes used by the organization.
 
-### Stage 2: As soon as the required changes are done in the organization, the ISO auditor does the final auditing. The auditor will check whether all the non-conformities have been eliminated or not as per ISO quality standards. When the auditor of ISO is satisfied then they will prepare the final ISO audit report and forward it to the registrar.
+Stage 2: As soon as the required changes are done in the organization, the ISO auditor does the final auditing. The auditor will check whether all the non-conformities have been eliminated or not as per ISO quality standards. When the auditor of ISO is satisfied then they will prepare the final ISO audit report and forward it to the registrar.
 
 ## 5. Complete ISO Certification: As soon as all the non-conformities are addressed and all the findings are put in the ISO audit report, the registrar will grant the ISO certification.
 
